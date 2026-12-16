@@ -1,5 +1,8 @@
 # RVTools
 
+Download latest version from Releases:       
+https://github.com/rvnex/RVTools/releases/tag/v4.8.2
+
 ## Introduction
 
 RVTools is a Windows-based reporting and inventory utility for VMware vSphere environments. It connects to VMware vCenter Server or individual ESXi hosts and collects detailed information about virtual infrastructure, including virtual machines, hosts, datastores, networks, resource pools, clusters, and virtual machine hardware. The collected data is presented in an Excel-compatible workbook, allowing virtualization administrators to analyze infrastructure configurations, identify resource allocation issues, and prepare operational reports.
@@ -18,7 +21,7 @@ To generate a VMware infrastructure report, launch RVTools on a Windows workstat
 
 After establishing the connection, RVTools retrieves inventory information through the vSphere API. The results are organized into worksheets representing different infrastructure components. Common views include vInfo for virtual machine inventory, vCPU for processor configuration, vMemory for memory allocation, vDisk for virtual disks, vNetwork for network adapters, vHost for ESXi hosts, and vDatastore for storage information.
 
-Additional worksheets provide details about snapshots, VMware Tools, resource pools, clusters, distributed switches, and other vSphere objects. Administrators can switch between these views to investigate specific configuration areas. For example, the vDisk worksheet helps identify virtual machines with large provisioned disks, while vTools provides information about VMware Tools installation and version status.
+Additional worksheets provide details about snapshots, VMware Tools, resource pools, clusters, distributed switches, and other vSphere objects. Administrators can switch between these views to investigate specific configuration areas. For example, the vDisk worksheet helps identify virtual machines with large provisioned disks, while vTools provides information about VMware Tools installation and version status
 
 Use the export functionality to save the collected information in an Excel-compatible format. The resulting workbook can be filtered, sorted, and shared with infrastructure teams. For repeatable reporting, use consistent connection targets and collection procedures. If inventory data appears incomplete, verify account permissions, vCenter connectivity, API availability, and the scope of the selected connection.
 
